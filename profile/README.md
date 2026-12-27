@@ -9,6 +9,7 @@ Diese Organisation gehört zu [Dr.wait](https://www.drwait.de/). Hier veröffent
 - Bucht Termine direkt im Dr.wait Terminkalender
 - Nimmt Rezeptbestellungen auf und füllt Formulare aus
 - Stellt Anrufe bei Bedarf zum Praxisteam durch
+- Ruft Anrufer im Auftrag der Praxis zurück ([KI-Rückruf](https://www.drwait.de/d/docs/telefonassistent/ki-rueckruf))
 - Legt Gespräche mit Anliegen und Rückrufnummer im Posteingang der Praxis ab
 - Spricht mit Anrufern auch in anderen Sprachen
 
@@ -16,7 +17,7 @@ Diese Organisation gehört zu [Dr.wait](https://www.drwait.de/). Hier veröffent
 
 | Repository | Inhalt |
 | --- | --- |
-| [telefonanlage-einrichten](https://github.com/telefonassistent/telefonanlage-einrichten) | Den Telefonassistenten per SIP in die Telefonanlage der Praxis einbinden: FRITZ!Box, 3CX, Ansitel und andere SIP-fähige Anlagen |
+| [telefonanlage-einrichten](https://github.com/telefonassistent/telefonanlage-einrichten) | Den Telefonassistenten per Rufumleitung oder SIP einbinden: Anleitungen für FRITZ!Box, 3CX, STARFACE, Telekom, sipgate und viele weitere Anlagen und Anbieter |
 
 ## Links
 
@@ -25,4 +26,4 @@ Diese Organisation gehört zu [Dr.wait](https://www.drwait.de/). Hier veröffent
 - Über Dr.wait: [github.com/drwait/overview](https://github.com/drwait/overview)
 - Support: [WhatsApp +49 30 12076512](https://wa.me/493012076512)
 
-Dr.wait UG (haftungsbeschränkt), Calw
+Dr.wait GmbH, Calw
